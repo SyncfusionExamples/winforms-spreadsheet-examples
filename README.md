@@ -1,102 +1,54 @@
 # winforms-spreadsheet-getting-started
 
-The WinForms Spreadsheet Control is an Excel-inspired control that allows you to create, edit, view, and format Microsoft Excel files without having Excel installed. It provides an integrated ribbon to cover any possible business scenario and easily maximize it. In addition, it supports built-in calculation engine with more than 400+ of the most widely used formulas. It is built with [.NET Excel library](https://www.syncfusion.com/excel-framework/net?utm_source=github&utm_medium=listing&utm_campaign=winforms-spreadsheet-github-samples)(Essential XlsIO), which features a full-fledged object model similar to the Microsoft Office Automation libraries.
+This repository contains examples of Syncfusion WinForms Spreadsheet Editor (Desktop) control.
 
-![Syncfusion WinForms Spreadsheet Control](https://cdn.syncfusion.com/visual-studio-market/winforms/showcase/spreadsheet.png)
+## Key features
 
-## Features and Benefits 
+* Ribbon – Ribbon integrated with organically enhanced UI experience.
 
-### Read, edit, and write Excel files, compatible with versions 97 to 2016
-Read and write all popular Excel file formats, including XLS and XLSX. A file can be opened in one format and saved in another format.
+* Editing and Selection-Interactive support for editing and cell selection in workbook.
 
-### Experience Excel like Ribbon UI
-* The spreadsheet ribbon provides a familiar, Excel-like user interface to help end users work with Excel files.
-* The ribbon can easily be customized to manipulate Excel workbooks based on application requirements.
-* Allows you to create your own ribbon or toolbar to manipulate Excel workbooks using predefined commands of the control.
+* Formulas - Provides support for 400+ most widely used formulas which any business user needs and allows you to add, remove and edit the formulas like in excel.
 
-### High performance
+* Name Manager – Supports the name ranges in the formulas. By using the name ranges, you can specify the name of the cell range, and then you can use it in the formula more easily without hassling of remembering cell locations.
 
-**Instant loading** - Load and manipulate Excel-like workbooks with a large amount of data and any number of worksheets in less time with minimal memory consumption.
+* Data validation – Provides support to ensure the data integrity by enforcing end users to enter valid data into the cells and if entered data does not meet the specified criteria, and error message is displayed.
 
-**Smooth scrolling** - Provides a smooth scrolling experience even with many cells in the view.
+* Floating Cells- Provides support for floating cell mode that is when the text exceeds the length of the cell, it will float the text to the adjacent cell.
 
-### Data editing
+* Merge Cells - Merge two or more adjacent cells into a single cell and display the contents of one cell in the merged cell.
 
-**Data editing** - Allows adding, editing the range reference directly using a mouse or keyboard when entering formulas, just like Excel.
+* Conditional Formatting- Provides support for excel compatible conditional formatting and allows you to apply formats to a cell or range of cells depending on the value of cells or formula that meet specific criteria. Also provides support to define and import the conditional formatting rules such as Data Bars, Icon Sets and Color Scales options which are used to visualize the data.
 
-**Data validation** - Validate the edited values based on the data validation rules defined for a cell or range of cells. Data validation can be applied with operators, alert messages, [custom formulas](https://help.syncfusion.com/windowsforms/spreadsheet/custom-formula?utm_source=github&utm_medium=listing&utm_campaign=winforms-spreadsheet-github-samples), and drop-down lists.
+* Cell Comments- Supports comments that provide additional information about a cell such as what the value represents. And it would be useful if you want the end users to understand the data in the cells more deeply.
 
-**Undo and redo** - Undo and redo changes can be made in an Excel workbook. Similarly, there is no limit to the number of undo and redo operations in spreadsheet.
+* Hyperlinks and Bookmarks- Provides support to import, create, and edit hyperlinks and bookmarks. The hyperlink is a convenient way to navigate or browse data within a worksheet or other worksheets in a workbook.
 
-**Clipboard operations** - Allow users to enable Excel-like paste option to paste a value or formula with or without formatting.
+* Undo/Redo - Provides support to undo or redo the changes that you have made in the workbook.
 
-### Hyperlinks and bookmarks
-Provides built-in support for hyperlinks and bookmarks. Additionally, supports navigation through bookmarks to a specific cell or range of cells in a workbook like Excel.
+* Clipboard Operations – Provides support for Cut/Copy/Paste Operations in Spreadsheet.
 
-### Efficient formula calculations
-A wide range of formulas is available with cross-sheet references, named ranges, table formulas, and array formula support.
+* Fill Series – Provides support to automatically fill cells with data that follows or completes a pattern.
 
-**Built-in functions** - The built-in calculation engine is preloaded with more than 400+ Excel-compatible functions covering a broad range of business scenarios.
+* Freeze panes – Provides support to freeze rows/columns.
 
-**Auto calculation** - Cell values are recalculated when a precedent cell is edited.
+* Resizing and Hiding – Provides interactive support to resize or hide/unhide the rows and columns.
 
-### Styles and data formatting
+* Charts, Pictures and Textboxes - Provides support to import Charts, Pictures and Textboxes.
 
-**Font** - Import and modify various font formatting options like font size, font family, font styles, font color, and fill color.
+* Sparklines – Provides support to import Sparklines.
 
-**Align and merge cells** - Import and modify various alignments, merged cells, and wrap settings from Excel.
+* Outlines - Provides support to group or ungroup rows and columns.
 
-**Number formats** - Import and modify number formats such as currency, percentage, short date, long date, time, fraction, scientific, and custom number formats similar to Excel.
+* Workbook and Worksheet Protection- Provides support to protect the worksheet and also supports to lock-down the structure and window of workbook, which enables you to prevent workbook from any structural change or from any change in size.
 
-### Conditional formatting
-Helps you to visually explore and analyze data, detect critical issues, and identify patterns and trends.
+* Conversion – Provides support to export the workbook to PDF, HTML, Image and CSV.
 
-**Conditional styling** - Format the appearance of cells based on their value or values of other cells.
+* Zooming – Provides support to zoom in and zoom out of the worksheet view.
 
-**Data bars** - Use gradient or solid data bars to easily spot the largest to the smallest numbers.
+* Localization - Provides support to localize all the static text in a Ribbon and all dialogs to any desired language.
 
-### Outline (Group)
-Import outlines and group or ungroup rows and columns at runtime.
-
-### Data shapes
-
-**Charts** - Import charts from Excel that can be defined at runtime. This helps visually enhance the represented data.
-
-**Sparklines** - Import sparklines from excel to visually represent data in a row.
-
-### User friendly UI Interactions
-
-**Touch optimized** - The spreadsheet control is touch-optimized for all user interactions like Excel.
-
-**Excel-like selection** - Select a range of cells, rows, columns, and tables. The spreadsheet control also supports all keyboard interactions with cell selections.
-
-### Data management
-
-Import and export data from various sources with the help of [.NET Excel library](https://www.syncfusion.com/excel-framework/net?utm_source=github&utm_medium=listing&utm_campaign=winforms-spreadsheet-github-samples) (Essential XlsIO) as an intermediary.
-
-### Worksheet management
-* Insert, delete and rename - Insert and delete worksheets in a workbook. You can rename the worksheet by editing the UI or programmatically.
-
-* Hide and unhide - Hide and unhide worksheets in a workbook.
-
-* Gridlines - Customize the visibility and color of gridlines.
-
-* Headings - Control the visibility of row and column headers in a worksheet.
-
-### Protection and encryption
-* Protect worksheets with or without a password, and restrict user actions like row and column insertion, deletion, resizing, and more.
-
-* Protect the structure of a workbook.
-
-* Encrypt workbooks with a password to prevent users from opening them.
-
-### Conversion and printing
-* **PDF** - Convert a spreadsheet workbook or worksheet to PDF format. Various customization options are provided, like embedding fonts, ignoring empty pages or worksheets, and showing or hiding headers and footers.
-
-* **Image** - Worksheets can be converted to BMP, JPEG, PNG and other image formats, with content such as data, formatting], charts, tables, and [shapes](https://help.syncfusion.com/windowsforms/spreadsheet/shapes?utm_source=github&utm_medium=listing&utm_campaign=winforms-spreadsheet-github-samples).
-
-### Localization
-Localize all static text in the ribbon and built-in dialogs to any desired language.
+* Supported file types - Ability to import the different types of excel which are XLS, XLSX, XLSM, XLT, XLTX, CSV(Comma delimited) respectively.
 
 ## Samples Links
 
