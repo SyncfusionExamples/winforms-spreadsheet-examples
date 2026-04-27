@@ -1,4 +1,4 @@
-# winforms-spreadsheet-getting-started
+# winforms-spreadsheet-examples
 
 This repository contains examples of Syncfusion WinForms Spreadsheet Editor (Desktop) control.
 
